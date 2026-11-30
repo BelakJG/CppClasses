@@ -9,6 +9,8 @@ private:
     size_t array_size;
     T* array_data;
 public:
+    using value_type = T;
+
     RuntimeArray(size_t s = 0);
     ~RuntimeArray();
     RuntimeArray(const RuntimeArray& other);
